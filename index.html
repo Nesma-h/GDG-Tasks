@@ -42,7 +42,7 @@
         </thead>
 
         <tbody style="text-align: center;">
-            <tr colspan="2">
+            <tr>
                 <td rowspan="2">TechCorp Solutions</td>
                 <td rowspan="2"><img src="./imgs/logo1.png" alt="img1" srcset="" style="width: 150px; height:150px">
                 </td>
@@ -104,72 +104,69 @@
     <h2 style="color: #0D6B78; ">Contact Me</h2>
     <p>Feel Free to reach out to me using the form below . I'd love to hear from you</p>
 
-    <form style="width: 30%;">
+    <form style="width: 30%;"  >
         <fieldset>
             <legend>Personal Information</legend>
             <table border="0" cellpadding="10" cellspacing="0" style="width: 100%;">
                 <tr>
                     <td><label for="fst">First Name: *</label></td>
-                    <td><input type="text" required id="fst"></td>
+                    <td><input type="text" required id="fst" name="FirstName"></td>
                 </tr>
                 <tr>
                     <td><label for="lst">Last Name: *</label></td>
-                    <td><input type="text" id="lst" required></td>
+                    <td><input type="text" id="lst" required  name="lastName"></td>
                 </tr>
                 <tr>
                     <td><label for="email">Email Address: *</label></td>
-                    <td><input type="email" id="email" required></td>
+                    <td><input type="email" id="email" required name="Email"></td>
                 </tr>
                 <tr>
                     <td><label for="num">Phone Number:</label></td>
-                    <td><input type="tel" id="num"></td>
+                    <td><input type="tel" id="num" name="Number"></td>
                 </tr>
                 <tr>
                     <td><label for="date">Preferred Meeting Date:</label></td>
-                    <td><input type="date" id="date"></td>
+                    <td><input type="date" id="date" name="date"></td>
                 </tr>
                 <tr>
-                    <td>Best Time to Contact:</td>
-                    <td><input type="time"></td>
+                    <td><label for="time">Best Time to Contact:</label></td>
+                    <td><input type="time" id="time" name="time"></td>
                 </tr>
             </table>
 
 
         </fieldset>
-    </form>
-
-    <form style="width: 30%;">
         <fieldset>
             <legend>Project Detail</legend>
             <table border="0" cellpadding="10" cellspacing="0" style="width: 100%;">
 
                 <tr>
-                    <td>Project Type: *</td>
-                    <td><input type="text" required></td>
+                    <td><label for="project">Project Type: *</label></td>
+                    <td><input type="text" required id="project" name="projectType"></td>
                 </tr>
                 <tr>
-                    <td>Project Description: *</td>
-                    <td><input type="text" required></td>
+                    <td><label for="projectDes">Project Description: *</label></td>
+                    <td><input type="text" required id="projectDes" name="ProjectDescription"></td>
                 </tr>
                 <tr>
                     <td><label for="">Budget Range:</label></td>
                 </tr>
                 <tr>
                     <td>
-                        <div><input type="radio" name="budget"> Under $5,000</div>
-                        <div><input type="radio" name="budget"> $5,000 - $10,000</div>
-                        <div><input type="radio" name="budget"> $10,000 - $25,000</div>
-                        <div><input type="radio" name="budget"> Over $25,000</div>
+                        <div><input type="radio" name="budget" value="Under $5,000"> Under $5,000</div>
+                        <div><input type="radio" name="budget" value="$5,000 - $10,000"> $5,000 - $10,000</div>
+                        <div><input type="radio" name="budget" value="$10,000 - $25,000"> $10,000 - $25,000</div>
+                        <div><input type="radio" name="budget" value="Over $25,000"> Over $25,000</div>
                     </td>
                 </tr>
                 <tr><td><label>Services Required (Check all that apply):</label></td></tr>
                 <tr>
                     <td>
-                    <div><input type="checkbox" name="service"> UI/UX Design</div>
-                    <div><input type="checkbox" name="service"> Frontend Development</div>
-                    <div><input type="checkbox" name="service"> Backend Development</div>
-                    <div><input type="checkbox" name="service"> Hosting & Deployment</div>
-                    <div><input type="checkbox" name="service"> Maintenance & Support</div>
+                    <div><input type="checkbox" name="service" value="UI/UX"> UI/UX Design</div>
+                    <div><input type="checkbox" name="service" value="Frontend"> Frontend Development</div>
+                    <div><input type="checkbox" name="service" value="Backend"> Backend Development</div>
+                    <div><input type="checkbox" name="service" value="Hosting & Deployment"> Hosting & Deployment</div>
+                    <div><input type="checkbox" name="service" value="Maintenance & Support"> Maintenance & Support</div>
                     </td>
                 </tr>
                 <tr>
@@ -178,7 +175,7 @@
 
                 <tr>
                     <td >
-                        <select style="width: 100%; " id="select">
+                        <select style="width: 100%; " id="select" name="source">
                             <option>-- select source --</option>
                             <option name="google">Google Search</option>
                             <option name="social">Social Media</option>
@@ -192,12 +189,14 @@
 
 
         </fieldset>
-    </form>
 
     <div>
             <button type="submit" style="background-color:#34C5DA">Send Message</button>
             <button type="reset" style="background-color: red;">Clear Form</button>
     </div>
+    </form>
+
+    
 
 </body>
 
