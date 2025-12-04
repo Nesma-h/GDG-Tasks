@@ -1,0 +1,592 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Roboto, Helvetica, Arial, sans-serif;
+}
+
+:root {
+    --main-color: #8e52ff;
+}
+
+nav {
+    background-color: #F4F3FF;
+    position: sticky;
+    top: 0;
+    left: 0;
+    padding: 10px 40px;
+    z-index: 100;
+}
+
+nav .rightnav {
+    padding: 0 40px;
+    display: inline;
+    margin: 0 45px;
+}
+
+nav .rightnav div {
+    width: 55px;
+    height: 55px;
+    padding: 10px;
+    background-color: var(--main-color);
+    display: inline-block;
+    margin: 0 10px;
+    border-radius: 7px;
+}
+
+nav .rightnav div img {
+    width: 100%;
+}
+
+nav .rightnav span {
+    font-size: 30px;
+    font-weight: 900;
+
+}
+
+nav .navlinks {
+    padding: 40px;
+    display: inline;
+    text-align: center;
+    margin: 10px;
+}
+
+.emptyspace {
+    width: 5%;
+    display: inline-block;
+}
+
+nav .navlinks ul {
+
+    display: inline;
+}
+
+nav .navlinks ul li {
+    margin: 20px;
+    font-size: 17px;
+    display: inline-block;
+    position: relative;
+    transition: 0.3s ease-in-out;
+    cursor: pointer;
+}
+
+nav .navlinks ul li::after {
+    content: '';
+    background-color: var(--main-color);
+    width: 0;
+    height: 2px;
+    position: absolute;
+    bottom: -5px;
+    left: 0px;
+    transition: 0.3s ease-in-out;
+}
+
+nav .navlinks ul li:hover,
+nav .navlinks ul li.speciallink {
+    color: var(--main-color);
+}
+
+nav .navlinks ul li:hover::after,
+nav .navlinks ul li.speciallink::after {
+    width: 100%;
+}
+
+header {
+    padding: 40px;
+}
+
+header .droneimg {
+    width: 30%;
+    margin: 0 40px;
+    display: inline-block;
+    border: 2px solid #E2E2E2;
+    border-radius: 20px;
+}
+
+header .droneimg>div {
+    margin: 20px;
+    border-radius: 20px;
+    overflow: hidden;
+    position: relative;
+}
+
+header .droneimg>div img {
+    width: 100%;
+
+}
+
+header .droneimg .droneoffer {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    color: white;
+    background-color: var(--main-color);
+    padding: 5px 10px;
+    border-radius: 20px;
+    text-transform: uppercase;
+}
+
+header .dronedetails {
+    width: 45%;
+    display: inline-block;
+    /* background-color: aqua; */
+    vertical-align: top;
+    margin: 40px;
+
+}
+
+header .dronedetails>div:nth-of-type(1) div {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 20px;
+    /* text-transform: uppercase; */
+    margin: 5px;
+    font-size: 14px;
+    background-color: #A683FF;
+    color: white;
+}
+
+header .dronedetails>div:nth-of-type(2) p:nth-of-type(1) {
+    font-size: 30px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+header .dronedetails>div:nth-of-type(2) p:nth-of-type(1) span {
+    color: var(--main-color);
+}
+
+header .dronedetails>div:nth-of-type(2) p:nth-of-type(2),
+header .dronedetails>div:nth-of-type(2) p:nth-of-type(4) {
+    font-size: 18px;
+    line-height: 2;
+    margin-bottom: 10px;
+}
+
+header .dronedetails>div:nth-of-type(2) p:nth-of-type(3) {
+    font-size: 30px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+header .dronedetails>div:nth-of-type(2) p:nth-of-type(3) del {
+    font-weight: 100;
+    font-size: 20px;
+}
+
+header .dronedetails>div:nth-of-type(2) p:nth-of-type(3) span {
+    font-size: 14px;
+    background-color: #FEE1E3;
+    color: #BC3636;
+    padding: 5px 10px;
+    border-radius: 25px;
+}
+
+header .dronedetails>div:nth-of-type(3) button {
+    width: 90%;
+    padding: 15px 0;
+    border-radius: 25px;
+    font-size: 16px;
+    border: none;
+    margin: 10px 40px;
+    transition: 0.5s;
+    cursor: pointer;
+}
+
+header .dronedetails>div:nth-of-type(3) button:hover {
+    transform: scale(1.05);
+}
+
+header .dronedetails>div:nth-of-type(3) button:nth-of-type(1) {
+    background-color: var(--main-color);
+    color: white;
+}
+
+header .dronedetails>div:nth-of-type(3) button:nth-of-type(2) {
+    background-color: white;
+    border: #E2E2E2 2px solid;
+}
+
+.accessories {
+    background-color: #F4F3FF;
+    padding: 40px;
+}
+
+.title {
+    text-align: center;
+}
+
+.title p:nth-of-type(1) {
+    font-size: 30px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.title p span {
+    color: var(--main-color);
+}
+
+.title p:nth-of-type(2) {
+    font-size: 18px;
+}
+
+.accessories .accessories-cards {
+    padding: 20px 40px;
+    margin: 0 20px;
+}
+
+.accessories .accessories-cards .card {
+    width: 23%;
+    margin: 0 10px;
+    display: inline-block;
+    background-color: white;
+    border: #E2E2E2 2px solid;
+    padding: 20px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.accessories .accessories-cards .card:hover .card-img>div img {
+    transform: scale(1.03);
+}
+
+.accessories .accessories-cards .card .card-img>div {
+    position: relative;
+    margin-bottom: 10px;
+}
+
+.accessories .accessories-cards .card .card-img>div img {
+    width: 100%;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.accessories .accessories-cards .card .card-img>div div {
+    position: absolute;
+    top: 15px;
+    left: 10px;
+    color: white;
+    background-color: var(--main-color);
+    padding: 5px 10px;
+    border-radius: 20px;
+}
+
+
+.accessories .accessories-cards .card .card-detail h2 {
+    margin-bottom: 10px;
+}
+
+.accessories .accessories-cards .card .card-detail p {
+    line-height: 1.3;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+
+.accessories .accessories-cards .card .card-detail span {
+    font-weight: 800;
+    font-size: 25px;
+    margin-right: 40px;
+}
+
+.accessories .accessories-cards .card .card-detail button {
+    margin-left: 40px;
+    background-color: var(--main-color);
+    border: none;
+    border-radius: 20px;
+    color: white;
+    font-size: 16px;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.accessories .button button {
+    display: block;
+    margin: auto;
+    background-color: transparent;
+    padding: 15px 20px;
+    border-radius: 25px;
+    border: var(--main-color) 2px solid;
+    font-size: 18px;
+    color: var(--main-color);
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.accessories .button button:hover {
+    background-color: var(--main-color);
+    color: white;
+}
+
+.opinions {
+    margin: 40px;
+}
+
+.opinions .overall-opinion{
+    margin-top: 40px;
+}
+
+.opinions .rate {
+    border: #E2E2E2 2px solid;
+    padding: 40px 20px;
+    width: 25%;
+    text-align: center;
+    border-radius: 25px;
+    margin: 0 40px;
+    display: inline-block;
+    position: sticky;
+    top: 100px;
+    left: 30px;
+    vertical-align: top;
+}
+
+
+.opinions .overall-opinion .rate>span {
+    font-size: 30px;
+    font-weight: 800;
+}
+
+.opinions .overall-opinion .rate .stars img {
+    width: 20px;
+}
+
+.opinions .overall-opinion .rate p {
+    font-size: 18px;
+}
+
+.opinions .overall-opinion .rate .degree {
+    margin: 20px;
+}
+
+
+
+.opinions .overall-opinion .rate .degree>div {
+    display: inline-block;
+    width: 70%;
+    background-color: #E7E6EB;
+    border-radius: 30px;
+    height: 12px;
+}
+
+.opinions .overall-opinion .rate .degree>div div {
+    background-color: #E6AE05;
+    border-radius: 30px;
+    height: 12px;
+}
+
+.opinions .overall-opinion .rate .recommend {
+    position: relative;
+    /* background-color: #8e52ff; */
+    padding-top: 20px;
+}
+
+.opinions .overall-opinion .rate .recommend div {
+    display: inline-block;
+    margin-right: 15px;
+}
+
+.opinions .overall-opinion .rate .recommend div span {
+    font-weight: 900;
+    font-size: 18px;
+}
+
+
+.opinions .overall-opinion .rate .recommend::before {
+    content: '';
+    width: 100%;
+    position: absolute;
+    height: 3px;
+    background-color: #E7E6EB;
+    left: 0;
+    top: 0;
+}
+
+.messages {
+    width: 60%;
+    display: inline-block;
+}
+
+.messages .message {
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    border: #E7E6EB 2px solid;
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.messages .message .user-photo {
+    width: 60px;
+    height: 60px;
+    border: var(--main-color) 2px solid;
+    border-radius: 50%;
+    display: inline-block;
+
+}
+
+.messages .message .user-photo img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 30px;
+}
+
+.messages .message .user-info {
+    display: inline-block;
+    vertical-align: top;
+    margin-top: 10px;
+}
+
+.user-name {
+    font-weight: 900;
+}
+
+
+.rating {
+    display: inline-block;
+}
+
+.stars {
+    display: inline-block;
+}
+
+.stars img {
+    width: 20px;
+}
+
+.rating-number {
+    display: inline-block;
+}
+
+.verified-time {
+    display: inline-block;
+    margin-left: 40px;
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+
+.verified {
+    background: #F4F3FF;
+    color: var(--main-color);
+    padding: 3px 10px;
+    border-radius: 15px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.time {
+    display: block;
+    font-size: 13px;
+    color: #999;
+    margin-bottom: 20px;
+}
+
+.review-text {
+    line-height: 1.6;
+    color: #444;
+    padding-left: 15px;
+}
+
+.messages button {
+    display: block;
+    margin: 15px auto;
+    background-color: transparent;
+    padding: 15px 20px;
+    border-radius: 25px;
+    border: var(--main-color) 2px solid;
+    font-size: 18px;
+    color: var(--main-color);
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.messages button:hover {
+    background-color: var(--main-color);
+    color: white;
+}
+
+footer {
+    background-color: #101828;
+    color: white;
+    padding: 50px 40px;
+}
+
+.footer-header {
+    margin-bottom: 40px;
+    padding-bottom: 25px;
+    display: inline-block;
+    width: 30%;
+    margin-right: 40px;
+}
+.logo-img{
+    width: 55px;
+    height: 55px;
+    padding: 10px;
+    background-color: var(--main-color);
+    display: inline-block;
+    margin: 0 10px;
+    border-radius: 7px;
+    margin-bottom: 20px;
+}
+.logo-img img{
+    width: 100%;
+}
+footer .logo {
+    font-size: 32px;
+    font-weight: bold;
+    color: white;
+}
+
+.footer-header>p {
+    color: #aaa;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+footer .links {
+    width: 65%; 
+    display: inline-block;
+    vertical-align: top;
+    margin-right: 20px;
+}
+
+
+footer .links .col {
+    width: 20%; 
+    display: inline-block;
+    vertical-align: top;
+    margin-right: 5%; 
+}
+
+
+
+.col-title {
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+    margin-bottom: 20px;
+    display: block;
+}
+
+.footer-list {
+    list-style: none;
+}
+
+.footer-list li {
+    margin-bottom: 12px;
+}
+
+.footer-list a {
+    color: #aaa;
+    text-decoration: none;
+    font-size: 15px;
+    transition: color 0.3s;
+}
+
+.footer-list a:hover {
+    color: white;
+    cursor: pointer;
+}
