@@ -1,0 +1,252 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    width: 80%;
+    margin: auto;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 45px;
+}
+
+nav .logo img {
+    width: 100%;
+}
+
+nav .links ul {
+    display: flex;
+    list-style: none;
+    gap: 35px;
+    color: hsl(238, 22%, 44%);
+}
+
+header .head {
+    display: flex;
+    gap: 20px;
+}
+
+header .head>div {
+    width: 50%;
+}
+
+header .head>div img {
+    width: 100%;
+}
+
+header .head>div:nth-of-type(1) {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    justify-content: center;
+}
+
+header .head>div:nth-of-type(1) h1 {
+    color: hsl(243, 87%, 12%);
+
+}
+
+header .head>div:nth-of-type(1) p {
+    color: hsl(238, 22%, 44%);
+    line-height: 1.2;
+
+}
+
+header .head>div:nth-of-type(1) div {
+    display: flex;
+    gap: 10px;
+
+}
+
+header .head>div:nth-of-type(1) div input {
+    border: 2px solid hsl(0, 0%, 75%);
+    padding: 10px;
+    width: 60%;
+    border-radius: 5px;
+
+}
+
+header .head>div:nth-of-type(1) div button {
+    padding: 7px 40px;
+    background-color: hsl(224, 93%, 58%);
+    color: white;
+    border: none;
+    border-radius: 10px;
+}
+
+.sec1 {
+
+    background: url('../images/bg-curve-desktop.svg') top/cover;
+    padding: 45px 0;
+
+
+}
+
+.sec1>div {
+    width: 80%;
+    margin: 40px auto;
+    display: flex;
+
+}
+
+.sec1 .detail {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    justify-content: center;
+}
+
+.sec1 .detail h2 {
+    font-size: 35px;
+
+}
+
+.sec1 .detail p {}
+
+.sec1 .detail>div:nth-of-type(1) {
+    color: hsl(170, 45%, 43%);
+    border-bottom: hsl(170, 45%, 43%) solid 2px;
+    width: max-content;
+    display: flex;
+    gap: 5px;
+}
+
+.sec1 .img {
+    width: 50%;
+    display: flex;
+    justify-content: end;
+
+}
+
+.sec1 .img img {
+    width: 70%;
+}
+
+.sec1 .detail .card {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 1px 1px 10px gray;
+    width: 60%;
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+    padding: 20px;
+}
+
+.sec1 .detail .card>p {
+    color: hsl(238, 22%, 44%);
+    font-size: 14px;
+}
+
+.sec1 .detail .card>div {
+    display: flex;
+    gap: 30px;
+}
+
+.sec1 .detail .card>div div:nth-child(1) {
+    width: 50px;
+
+}
+
+.sec1 .detail .card>div img {
+    width: 100%;
+    border-radius: 50%;
+}
+
+.sec1 .detail .card>div p {
+    font-weight: 700;
+
+}
+
+.sec1 .detail .card>div span {
+    color: hsl(238, 22%, 44%);
+}
+
+.sec2>div {
+    width: 80%;
+    margin: auto;
+    display: flex;
+}
+
+.sec2 {
+    background-color: hsl(238, 22%, 44%);
+    padding: 40px;
+}
+
+.sec2>div div {
+    width: 50%;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+    color: hsl(240, 75%, 98%);
+}
+
+.sec2>div div p {}
+
+.sec2>div div span {
+    color: hsl(0, 0%, 75%);
+
+}
+
+.sec2>div div input {
+    border: 2px solid hsl(0, 0%, 75%);
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.sec2>div div button {
+    padding: 7px ;
+    background-color: hsl(224, 93%, 58%);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    width: 40%;
+    box-shadow: 1px 1px 10px hsl(224, 67%, 44%);
+}
+footer{
+    background-color: hsl(243, 87%, 12%);
+    color: hsl(240, 12%, 86%);
+    padding: 45px;
+
+}footer >div{
+    width: 80%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}footer .links{
+    display: flex;
+}
+
+footer >div ul{
+    width: 25%;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}footer >div ul li{
+    display: flex;
+    gap: 5px;
+}footer .icons {
+    display: flex;
+    gap: 10px;
+}footer .icons div{
+    width: 30px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid hsl(224, 93%, 58%);
+    border-radius: 50%;
+
+}footer .icons img{
+    width: 50%;
+}
