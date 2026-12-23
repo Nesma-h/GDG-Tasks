@@ -1,0 +1,308 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --main-color:#E32C89;
+    --second-color:#F9E4E3;
+    --text-color: #EEEFEE;
+}
+::selection{
+    background-color: var(--main-color);
+    color: var(--text-color)
+}
+header{
+    background-image: url('./images/background.png');
+    background-position: center;
+    background-size: cover;
+    height: 700px;
+}
+nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+nav .logo{
+    font-family: "Caveat", serif;
+    font-size: 25px;
+    color: var(--text-color);
+}
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    
+}
+nav ul li a{
+    font-family: "Nunito", sans-serif;
+    text-decoration: none;
+    font-weight: 500;
+    /* font-size: 18px; */
+    padding: 2px;
+    transition: 0.3s;
+    color: var(--second-color);
+    position: relative;
+    cursor: pointer;
+    text-transform: uppercase;
+}
+nav ul li a::after{ 
+    content: '';
+    position: absolute;
+    height: 2px;
+    width:100%;
+    opacity: 0;
+    background: var(--second-color);
+    transition: 0.5s;
+    left: 0;
+    bottom: 0;
+}
+nav ul li a:hover::after,
+nav ul li:first-child a::after{
+    opacity: 1;
+}
+header .head {
+    width: max-content;
+    margin:auto ;
+    text-align: center;
+    margin-top: 50px;
+    padding-top: 50px;
+}
+header .head p{
+    color: var(--text-color);
+    font-family: "Caveat", serif;
+    font-size: 70px;
+}
+header .head h1{
+    text-align: center;
+    font-size: 200px;
+    color: var(--second-color);
+    font-family: "Nunito", sans-serif;
+    text-transform: uppercase;
+}
+main{
+    background-color: black;
+    color: var(--text-color);
+    font-family: "Nunito", serif;
+}
+.collec-serveices{
+    display: flex;
+    gap: 20px;
+
+}
+.collec-serveices .collections{
+    width: calc((100% - 20px) / 5 * 3) ;
+    display: flex;
+    background-color: var(--second-color);
+    margin-top: 10px;
+    padding-right: 30px;
+}
+.collec-serveices .collections div:nth-child(2){
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.collec-serveices .collections div:nth-child(2) h2{
+    font-family: "Nunito", serif;
+    font-size: 40px;
+    margin-top: 20px;
+    color: var(--main-color);
+    position: relative;
+}
+.collec-serveices .collections div:nth-child(2) h2::after{
+    content: '';
+    position: absolute;
+    width: 50%;
+    bottom: 0;
+    left: 50%;
+    height: 2px;
+    background-color: var(--main-color);
+    transform: translateX(-50%);
+}
+.collec-serveices .collections div:nth-child(2) span{
+    color: var(--main-color);
+    font-weight: 700;
+}
+.collec-serveices .collections div:nth-child(2) p{
+    color: #554E4E;
+}
+.collec-serveices .collections div:nth-child(2) button{
+    background-color: var(--main-color);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.3s;
+    border-radius: 20px ;
+}
+.collec-serveices .collections div:nth-child(2) button:hover{
+    background-color: black
+}
+.collec-serveices .services{
+    width: calc((100% - 20px) / 5 * 2);
+    padding: 50px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.collec-serveices .services h2{
+    font-size: 20px;
+    margin-bottom: 20px;
+    color: var(--text-color);
+}
+.collec-serveices .services p:nth-child(2){
+    color: #AAAAAA;
+}
+.collec-serveices .services p:nth-child(3){
+    color: var(--main-color);
+    font-size: 14px;
+    line-height: 1.5;
+}
+.collec-serveices .services div{
+    display: flex;
+    gap: 50px;
+    color: white;
+    cursor: pointer;
+    justify-content: center;
+    font-size: 25px;
+}
+.collec-serveices .services div i{
+    transition: 0.3s;
+}
+.collec-serveices .services div i:hover{
+    color: var(--main-color);
+}
+.offers{
+    padding: 50px;
+}
+.offers .offer-cards{
+    display: flex;
+    gap: 60px;
+    margin-top: 10px;
+    padding: 50px;
+    flex-wrap: wrap;
+}
+.offers .offer-card{
+    width: calc( (100% - 120px )/3 );
+}
+.offers .offer-card img{
+    width: 100%;
+    border-radius: 20px;
+}
+.offers .offer-card >div:nth-child(2),
+.offers .offer-card >div:nth-child(3){
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 10px;
+}
+.offers .offer-card >div:nth-child(1){
+    position: relative;
+    transition: 0.3s;
+}
+
+.offers .offer-card div del{
+    color:#676464;
+    font-weight: 700;
+}
+.offers .offer-card div button{
+    background-color: var(--main-color);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.3s;
+    border-radius: 20px ;
+}
+.offers .offer-card div button:hover{
+    background-color: white;
+    color: var(--main-color);
+}
+.offers .offer-card .details-hidden{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    top: 20%;
+    visibility: hidden;
+    opacity: 0;
+    left: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+    padding: 20px;
+    transition:0.3s;
+}
+.offers .offer-card> div:nth-child(1):hover .details-hidden{
+    visibility: visible;
+    bottom: unset;
+    top: 0;
+    opacity: 1;
+}
+.photo{
+    height: 500px;
+    background-image: url('./images/lizzie-BqYoSL76lGo-unsplash\ 2.png');
+    background-position: center;
+    background-attachment:fixed ;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+}
+footer{
+    background-color: black;
+    padding: 50px;
+    font-family: "Nunito", serif;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    padding-bottom: 10px;
+}
+footer .col{
+    width: calc((100% - 150px) / 4);
+}
+footer .col h3{
+    color: var(--text-color);
+    margin-bottom: 10px;
+}
+footer .col ul{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px;
+}
+footer .col ul li a{
+    text-decoration: none;
+    color: #7c7b7b;
+    transition: 0.3s;
+}
+footer .footer-socials{
+    text-align: center;
+    margin-top: 40px;
+    display: flex;
+    gap: 10px;
+    width: 100%;
+    justify-content: center;
+}
+footer .footer-socials a{
+    color: #514b6c;
+    background-color: #01022E;
+    padding: 7px;
+    border: var(--text-color) 1px solid;
+    transition: 0.3s;
+    cursor: pointer;
+}
+footer .footer-socials a:hover{
+    background-color: var(--main-color);
+    border-color: var(--main-color);
+    color: white;
+}
