@@ -1,0 +1,20 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.heading{
+    background-color: rgb(140, 206, 184);
+    padding: 20px;
+    text-align: center;
+    height: 2000px;
+
+}.heading h1{
+    color: rgb(50, 83, 72);
+}.image{
+    height: 350px;
+    background-image: url('../images/background.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
