@@ -6,6 +6,8 @@ Every page here is hand-written **HTML and CSS**: no frameworks, no JavaScript. 
 
 Each folder below was its own repository. Its commits are merged here with their original history, so the authors and dates are unchanged. Folders are listed oldest to newest.
 
+Every folder also has its own short README with what it builds, the stack and the date.
+
 | Folder | What it is | Stack | Last commit | Commits |
 | --- | --- | --- | --- | --- |
 | [GDG---Task1](GDG---Task1) | Single-page personal portfolio: about, skills, experience timeline and contact sections. | HTML, CSS | 2025-11-02 | 3 |
